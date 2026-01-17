@@ -1,0 +1,11 @@
+/* Leaflet map styles */
+.leaflet-container {
+  height: 100%;
+  width: 100%;
+  z-index: 1;
+}
+
+.dog-marker {
+  background: transparent;
+  border: none;
+}
